@@ -228,11 +228,12 @@ if($result10==false) {
 
                 $joined=false;
 
-                if(!rowss($result11)) {
+                if(!sqlsrv_has_rows($result11)) {
                     echo "<p>No registered players.</p>";
                 }
 
                 while($players=sqlsrv_fetch_array($result11)) {
+
                     $name=$players['full_name'];
                     $slots=$players['no_of_slots'];
                     $player_id=$players['user_id'];
