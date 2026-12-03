@@ -14,7 +14,7 @@ if($connect==false) {
     die(print_r(sqlsrv_errors(), true));
 }
 
-$email=str_replace("'", "''", $_POST['email']);
+$email=$_POST['email'];
 $pass=$_POST['pass'];
 
 $sql="SELECT * FROM ADMINS WHERE email='$email'";
