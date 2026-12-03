@@ -33,7 +33,7 @@ $rows2=sqlsrv_fetch_array($result2);
 
 if($rows2 && $pass==$rows2['pass']) {
     $_SESSION['user_id']=$rows2['user_id'];
-    header("Location: userprofile.php");
+    header("Location: main.php");
     exit;
 }
 
