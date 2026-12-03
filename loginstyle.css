@@ -1,0 +1,50 @@
+html {
+scroll-behavior: smooth;
+}
+body {
+    background: linear-gradient(
+        135deg,
+        #FFF7F1 0%,
+        #F8F0E7 50%,
+        #FFF7F1 100%
+    );
+    font-family: "Archivo";
+    overflow-x: hidden;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+h1 {
+    font-weight: 900;
+    color: black;
+}
+
+label {
+    color: black;
+}
+
+.btn-primary {
+    background-color: #C5E02A !important;
+    border-color: #C5E02A !important;
+    color: black !important;
+}
+
+.btn-outline-primary:disabled {
+    color: #98AF1E !important;
+    border-color: #C5E02A !important;
+}
+.btn-outline-primary:hover {
+    background-color: #C5E02A !important;
+    border-color: #C5E02A !important;
+    color: black !important;
+}
+.btn-primary:hover {
+    background-color: #8b9c2b !important;
+    border-color: #8b9c2b !important;
+    color: rgb(255, 255, 255) !important;
+}
+.btn-primary:active {
+    background-color: #98AF1E !important;
+    border-color: #98AF1E !important;
+}
